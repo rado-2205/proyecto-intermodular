@@ -1,4 +1,4 @@
-# proyecto-intermodular Radomyr Moskalenk 1º DAW
+# proyecto-intermodular Radomyr Moskalenko 1º DAW
 
 ![Project Logo](https://via.placeholder.com/150)  
 *A brief tagline or one-liner describing your project.*
